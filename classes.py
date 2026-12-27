@@ -221,22 +221,3 @@ class UserProfile:
 # profile = UserProfile("Edberto", "edberto@example.com", 25)
 # print(profile.name)
 # print(profile)
-
-
-# ============================================================
-# LEARNING PRIORITY
-# ============================================================
-
-# 1. Classes and objects
-# 2. self and __init__
-# 3. Attributes and methods
-# 4. Instance vs class attributes
-# 5. Inheritance and super()
-# 6. Special methods
-# 7. Properties
-# 8. Class methods and static methods
-# 9. Dataclasses
-#
-# Remember:
-# Learn the basics first.
-# Revisit advanced concepts when a real project requires them.
