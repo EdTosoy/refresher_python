@@ -1,13 +1,3 @@
-"""
-PYTHON CLASSES — REFERENCE CHEATSHEET
-
-A reference for learning Object-Oriented Programming (OOP).
-
-Examples are independent. Uncomment or copy an example
-when you want to experiment with it.
-"""
-
-
 # ============================================================
 # 1. CLASS AND OBJECT
 # ============================================================
